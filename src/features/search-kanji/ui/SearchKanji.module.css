@@ -1,0 +1,38 @@
+.KanjiSearch {
+  color: var(--accent);
+  background: var(--border);
+  border: unset;
+  padding-inline: 8px;
+  width: 100%;
+  border: 1px solid gainsboro;
+  border-radius: 4px;
+}
+.KanjiSearch:focus {
+  outline: none;
+  border-color: unset;
+}
+
+.searchMain {
+  display: flex;
+  justify-self: center;
+  border: 5px solid var(--border);
+  width: 50%;
+}
+
+.filter {
+  padding-inline: 8px;
+}
+
+.searchContainer {
+  display: flex;
+  justify-content: space-between;
+  padding-block: 8px;
+  background-color: var(--code-bg);
+  width: 100%;
+}
+
+.ico {
+  fill: var(--accent);
+}
+
+/*# sourceMappingURL=SearchKanji.module.css.map */

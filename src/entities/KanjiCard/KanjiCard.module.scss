@@ -1,0 +1,37 @@
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 32px;
+  border-radius: 12px;
+  background: var(--code-bg);
+  color: white;
+  transition: 0.2s;
+  cursor: pointer;
+
+  &:hover {
+    //transform: translateY(-4px);
+    background: var(--accent-bg);
+    outline: 1px solid var(--accent-border);
+  }
+}
+
+.kanji {
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.info {
+  margin-top: 10px;
+}
+
+.meanings {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.readings {
+  font-size: 12px;
+  opacity: 0.6;
+}

@@ -1,0 +1,70 @@
+@charset "UTF-8";
+.jlptCard {
+  width: 100px;
+  aspect-ratio: 1;
+  font-size: 2em;
+  border-color: transparent;
+  border-radius: 50%;
+  font-weight: bold;
+  cursor: pointer;
+  opacity: 0.8;
+}
+.jlptCard:hover {
+  opacity: 1;
+  border-radius: 50%;
+}
+
+.jlptCardN5 {
+  background-color: var(--color-N5);
+  border: 5px solid var(--color-N5);
+  border-color: transparent;
+}
+.jlptCardN5:hover {
+  border: 5px solid var(--color-N5);
+}
+.jlptCardN5:hover:after {
+  position: relative;
+  display: none;
+  left: 20%;
+  content: "日";
+}
+
+.jlptCardN4 {
+  background-color: var(--color-N4);
+  border: 5px solid var(--color-N4);
+  border-color: transparent;
+}
+.jlptCardN4:hover {
+  border: 5px solid var(--color-N4);
+}
+
+.jlptCardN3 {
+  background-color: var(--color-N3);
+  border: 5px solid var(--color-N3);
+  border-color: transparent;
+}
+.jlptCardN3:hover {
+  border: 5px solid var(--color-N3);
+}
+
+.jlptCardN2 {
+  background-color: rgba(36, 65, 255, 0.75);
+  border: 5px solid;
+  border-color: transparent;
+}
+.jlptCardN2:hover {
+  border: 5px solid rgba(36, 65, 255, 0.75);
+}
+
+.jlptCardN1 {
+  background-color: #ffffff;
+  border: 10px solid #ffffff;
+  color: var(--color-N5);
+}
+.jlptCardN1:hover {
+  background: var(--color-N5);
+  border: 5px solid #ffffff;
+  color: #ffffff;
+}
+
+/*# sourceMappingURL=JlptSelector.module.css.map */

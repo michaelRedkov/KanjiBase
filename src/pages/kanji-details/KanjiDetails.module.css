@@ -1,0 +1,26 @@
+.container {
+  display: block;
+  padding: 8px;
+  margin: 8px;
+  border: 1px solid var(--border);
+}
+
+.container__inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.infoMenu {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  color: var(--text-h);
+}
+.infoMenu__item {
+  text-align: left;
+  border-bottom: 1px solid var(--accent-border);
+}
+
+/*# sourceMappingURL=KanjiDetails.module.css.map */
